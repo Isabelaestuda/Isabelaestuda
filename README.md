@@ -1,6 +1,6 @@
 # Oi, eu sou a Isabela 👋
 
-**Estudante de Análise e Desenvolvimento de Sistemas (Senac) · Back-end Java**
+**Estudante de Análise e Desenvolvimento de Sistemas (Senac) · Back-end Java** <br>
 Formatura prevista para julho de 2027 · **Buscando estágio em desenvolvimento back-end**
 
 Sempre fui curiosa em entender o que acontece por baixo dos panos de um sistema. Hoje isso virou meu foco: construir APIs organizadas, testadas e fáceis de manter.
